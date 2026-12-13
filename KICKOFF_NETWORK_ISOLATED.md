@@ -18,14 +18,14 @@ Before execution, report the existing roster, revised assignments, paused work, 
 
 ## Mandatory priorities
 
-**P0 — Network-isolated infrastructure and connectivity**
+### P0 — Network-isolated infrastructure and connectivity
 
 - Validate Azure governance policies and current Microsoft Foundry capabilities.
 - Deploy policy-compliant Terraform infrastructure, including private networking, Bastion/jumpbox, Foundry, private MCP, and Cosmos DB.
 - Prove an authenticated Foundry Prompt Agent → private MCP → Cosmos DB read/write operation.
 - Capture actual test evidence.
 
-**P1 — Essential Memory**
+### P1 — Essential Memory
 
 - Configure `pa-memory-phase1`.
 - Seed synthetic prior authorization case PA-1042.
