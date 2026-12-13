@@ -1,6 +1,27 @@
 {
-  "universe_usage_history": [],
-  "assignment_cast_snapshots": {},
-  "transaction_id": "222cdf1b-e8c0-456c-851c-41a2816c728b",
-  "registry_revision": 1
+  "universe_usage_history": [
+    {
+      "universe": "Descriptive",
+      "used_at": "2026-12-12T19:48:22.907Z"
+    }
+  ],
+  "assignment_cast_snapshots": {
+    "bare-bones-confirmed-2026-12-12": {
+      "universe": "Descriptive",
+      "created_at": "2026-12-12T19:48:22.907Z",
+      "agents": [
+        "architect",
+        "terraform",
+        "mcp",
+        "agent-demo",
+        "tester",
+        "scribe",
+        "ralph",
+        "rai",
+        "fact-checker"
+      ]
+    }
+  },
+  "registry_revision": 2,
+  "transaction_id": "d96b7457-b075-4439-aadc-a583e320eee3"
 }

@@ -1,35 +1,33 @@
 # Work Routing
 
-How to decide who handles what.
-
 ## Routing Table
 
-| Work Type | Route To | Examples |
-|-----------|----------|----------|
-
-Preset installation adds concrete routes for the configured team. Add or edit rows
-here only when their agent names also exist in the casting registry.
+| Work Type | Route To | Concrete ownership |
+|-----------|----------|--------------------|
+| Platform support, API versions, auth contract, region, G0 verdict | architect | New Foundry Basic setup, Functions remote MCP, verified West US 3 model/quota and blocker resolution |
+| Infrastructure, identities, budgets, teardown | terraform | Minimal Terraform, provider registration, Cosmos data RBAC, Function Storage and resource-group cleanup |
+| Memory tools and server enforcement | mcp | Authenticated phase/run/case permissions, Cosmos CRUD, ETags, idempotency, reconciliation, history and controlled procedures |
+| Agent definitions, synthetic data and playground | agent-demo | Three Prompt Agents, scoped connections, fixtures, idempotent deployment, seed/reset and playground runbook |
+| Gates, traces, negative cases and held-out evaluation | tester | G1-G5 evidence, fresh conversations, authorization denial, conflicts, deterministic evaluation and reset rehearsal |
+| Accepted durable decisions | Scribe | Merge accepted decisions through the configured state backend; no session/log manufacture |
+| Ready work and blocker monitoring | Ralph | Monitor gates and owner handoffs without starting blocked downstream implementation |
+| Synthetic-only and administrative-only safety review | Rai | Reject PHI, unsupported clinical claims, agent approval tools and unsafe procedure activation |
+| Support and outcome claim review | Fact Checker | Verify official sources and distinguish documentation, live reads and executed connectivity |
 
 ## Issue Routing
 
 | Label | Action | Who |
 |-------|--------|-----|
-| `squad` | Triage: analyze issue, assign `squad:{member}` label | Lead |
-| `squad:{name}` | Pick up issue and complete the work | Named member |
-
-### How Issue Assignment Works
-
-1. When a GitHub issue gets the `squad` label, the **Lead** triages it — analyzing content, assigning the right `squad:{member}` label, and commenting with triage notes.
-2. When a `squad:{member}` label is applied, that member picks up the issue in their next session.
-3. Members can reassign by removing their label and adding another member's label.
-4. The `squad` label is the "inbox" — untriaged issues waiting for Lead review.
+| `squad` | Triage and route within the confirmed scope | architect |
+| `squad:{name}` | Handle the bounded assignment for that registered member | Named member |
 
 ## Rules
 
-1. **Eager by default** — spawn all agents who could usefully start work, including anticipatory downstream work.
-2. **Scribe always runs** after substantial work, always as `mode: "background"`. Never blocks.
-3. **Quick facts → coordinator answers directly.** Don't spawn an agent for "what port does the server run on?"
-4. **When two agents could handle it**, pick the one whose domain is the primary concern.
-5. **"Team, ..." → fan-out.** Spawn all relevant agents in parallel as `mode: "background"`.
-6. **Anticipate downstream work.** If a feature is being built, spawn the tester to write test cases from requirements simultaneously.
-7. **Issue-labeled work** — when a `squad:{member}` label is applied to an issue, route to that member. The Lead handles all `squad` (base label) triage.
+1. The coordinator dispatches only explicitly authorized scope. This initialization stops at G0; no speculative G1-G5 work.
+2. Architect owns the G0 verdict. Documentary support is not authenticated playground connectivity.
+3. Keep West US 3; never silently switch region, model SKU or security requirements to bypass a blocker.
+4. Use one new Foundry project, public authenticated Functions MCP and application Cosmos memory. Preserve the other track.
+5. All mutable decisions, histories, identity, audit and memory use governed state tools; never filesystem state writes or manual state commits.
+6. Route durable decision merging to Scribe only when accepted decisions exist. Do not create logging/session files.
+7. Review rejection requires a different revision owner if the reviewer applies lockout; the coordinator enforces it.
+8. Do not store personal user information, credentials or real PHI. Approval remains a trusted administrative operation, never an agent tool.

@@ -1,8 +1,90 @@
 {
   "schema": "squad-agent-provenance/v1",
   "schema_version": 1,
-  "revision": 1,
-  "generated_at": "1970-01-01T00:00:00.000Z",
-  "agents": {},
-  "transaction_id": "222cdf1b-e8c0-456c-851c-41a2816c728b"
+  "revision": 2,
+  "generated_at": "2026-12-12T19:48:22.907Z",
+  "agents": {
+    "architect": {
+      "display_name": "architect",
+      "persistent_name": "architect",
+      "role": "Architecture and Gate 0 Owner",
+      "universe": "Descriptive",
+      "status": "active",
+      "created_at": "2026-12-12T19:48:22.907Z",
+      "updated_at": "2026-12-12T19:48:22.907Z"
+    },
+    "terraform": {
+      "display_name": "terraform",
+      "persistent_name": "terraform",
+      "role": "Infrastructure Engineer",
+      "universe": "Descriptive",
+      "status": "active",
+      "created_at": "2026-12-12T19:48:22.907Z",
+      "updated_at": "2026-12-12T19:48:22.907Z"
+    },
+    "mcp": {
+      "display_name": "mcp",
+      "persistent_name": "mcp",
+      "role": "MCP and Memory Engineer",
+      "universe": "Descriptive",
+      "status": "active",
+      "created_at": "2026-12-12T19:48:22.907Z",
+      "updated_at": "2026-12-12T19:48:22.907Z"
+    },
+    "agent-demo": {
+      "display_name": "agent-demo",
+      "persistent_name": "agent-demo",
+      "role": "Prompt Agent and Demo Engineer",
+      "universe": "Descriptive",
+      "status": "active",
+      "created_at": "2026-12-12T19:48:22.907Z",
+      "updated_at": "2026-12-12T19:48:22.907Z"
+    },
+    "tester": {
+      "display_name": "tester",
+      "persistent_name": "tester",
+      "role": "Acceptance and Evaluation Engineer",
+      "universe": "Descriptive",
+      "status": "active",
+      "created_at": "2026-12-12T19:48:22.907Z",
+      "updated_at": "2026-12-12T19:48:22.907Z"
+    },
+    "scribe": {
+      "display_name": "Scribe",
+      "persistent_name": "Scribe",
+      "role": "Decision Merger",
+      "universe": "Descriptive",
+      "status": "active",
+      "created_at": "2026-12-12T19:48:22.907Z",
+      "updated_at": "2026-12-12T19:48:22.907Z"
+    },
+    "ralph": {
+      "display_name": "Ralph",
+      "persistent_name": "Ralph",
+      "role": "Work Monitor",
+      "universe": "Descriptive",
+      "status": "active",
+      "created_at": "2026-12-12T19:48:22.907Z",
+      "updated_at": "2026-12-12T19:48:22.907Z"
+    },
+    "rai": {
+      "display_name": "Rai",
+      "persistent_name": "Rai",
+      "role": "Responsible AI Reviewer",
+      "universe": "Descriptive",
+      "status": "active",
+      "created_at": "2026-12-12T19:48:22.907Z",
+      "updated_at": "2026-12-12T19:48:22.907Z"
+    },
+    "fact-checker": {
+      "display_name": "Fact Checker",
+      "persistent_name": "Fact Checker",
+      "role": "Evidence Reviewer",
+      "universe": "Descriptive",
+      "status": "active",
+      "created_at": "2026-12-12T19:48:22.907Z",
+      "updated_at": "2026-12-12T19:48:22.907Z"
+    }
+  },
+  "transaction_id": "d96b7457-b075-4439-aadc-a583e320eee3"
 }

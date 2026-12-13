@@ -14,3 +14,25 @@
 # /Squad: state owned by squad-state branch
 # Squad: SubSquad activation file (local to this machine)
 .squad-workstream
+
+# Project-local validation tooling; not application source or Squad runtime state.
+.tools/
+
+# Terraform local backend and deployment artifacts (never commit credentials).
+**/.terraform/
+**/*.tfstate
+**/*.tfstate.*
+**/*.tfplan
+**/terraform.tfvars
+**/*.auto.tfvars
+**/crash.log
+**/crash.*.log
+.azure/
+infra/artifacts/
+**/local.settings.json
+**/*.zip
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
